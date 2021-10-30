@@ -14,7 +14,7 @@ The user will control the character with the arrow keys and press other keys to 
 The score will increase with certain items found as well as the amount and type of enemies killed. The score will be tracked in a corner of the screen and displayed as a final score when the player is defeated.
 
 ### Player Progression in the World
-There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world.
+There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world. The location of the cell in the grid that the player is on will be tracked on screen so that the user has reference of where he is in the world. While exploring this world, the user will periodically be given notifications on locations of enemy spawns. 
 
 ### How Difficulty Affects Gameplay
 In Terrene, the difficulty will affect the gameplay in various ways. First, with a higher difficulty setting the enemies will move towards the player at a faster pace. Additionally, stronger enemies will spawn more frequently on higher difficulty sections. Next, the points rewarded for killing enemies will be decreased as the difficulty increases. Finally, the player's health bar drastically decreases at higher difficulty sections.     
