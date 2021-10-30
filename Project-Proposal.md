@@ -1,6 +1,21 @@
-### Begin with an introduction that specifies the game genre and provides a high-level overview of the game concept.
+# Terrene
 
-### Provide a details section that describes how the game will be played, how scoring will work, how the player will progress from one level to the next (for games with a sequence of levels), how the selected difficulty level will affect the game play, etc. The more detail the better, within the overall space constraints.
+## Introduction
+
+Terrene is a third person top down action adventure game. The user controls the character and can traverse different sections of the world. The goal is to find the enemies that spawn into different sections of the world, and increase the score by defeating those enemies. The user's character will engage in close melee combat with the enemies, and depending on the difficulty dodge ranged attacks from the enemy. The user can also explore the world to find easter eggs to increase their score and talk to various NPC's (Non-playable-characters). 
+
+
+## Details
+
+### Interacting with the world
+The user will control the character with the arrow keys and press other keys to interact with the world (talking to npc's, interacting with items, etc.).
+ 
+### How scoring works
+The score will increase with certain items found, and amount or types of enemies killed.
+
+### Player progression in the world
+There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world.  
+
 
 ### Include a neatly drawn pencil sketch of the proposed game screen, with key elements labeled. For tips on how to get this image into your wiki, watch this video.
 
