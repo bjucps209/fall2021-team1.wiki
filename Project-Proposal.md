@@ -7,14 +7,17 @@ Terrene is a third person top down action adventure game. The user controls the 
 
 ## Details
 
-### Interacting with the world
+### Interacting With the World
 The user will control the character with the arrow keys and press other keys to interact with the world (talking to npc's, interacting with items, etc.).
  
-### How scoring works
+### How Scoring Works
 The score will increase with certain items found, and amount or types of enemies killed.
 
-### Player progression in the world
-There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world.  
+### Player Progression in the World
+There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world.
+
+### How Difficulty Affects Gameplay
+In Terrene, the difficulty will affect the gameplay in various ways. First, with a higher difficulty setting the enemies will move towards the player at a faster pace. Additionally, stronger enemies will spawn more frequently on higher difficulty sections. Next, the points rewarded for killing enemies will be decreased as the difficulty increases. Finally, the player's health bar drastically decreases at higher difficulty sections.     
 
 
 ### Include a neatly drawn pencil sketch of the proposed game screen, with key elements labeled. For tips on how to get this image into your wiki, watch this video.
