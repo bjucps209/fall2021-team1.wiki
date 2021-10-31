@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Terrene is a third person top down action adventure game featuring real time combat. The user controls the character and can traverse different sections of the world. The goal is to find the enemies that spawn into different sections of the world, and increase the score by defeating those enemies. The user's character will engage in close melee combat with the enemies, and depending on the difficulty dodge ranged attacks from the enemy. The user can also explore the world to find easter eggs to increase their score and talk to various NPC's (Non-playable-characters). 
+Terrene is a third person top-down action-adventure game featuring real time combat. The user controls the character and can traverse different sections of the world. The goal is to find the enemies that spawn into different sections of the world and increase the score by defeating those enemies. The user's character will engage in close melee combat with the enemies, and depending on the difficulty dodge ranged attacks from the enemy. The user can also explore the world to find easter eggs to increase their score and talk to various NPC's (Non-playable characters). 
 
 
 ## Details
