@@ -17,7 +17,10 @@ The score will increase with certain items found as well as the amount and type 
 There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world. The location of the cell in the grid that the player is on will be tracked on screen so that the user has reference of where he is in the world. While exploring this world, the user will periodically be given notifications on locations of enemy spawns. 
 
 ### How Difficulty Affects Gameplay
-In Terrene, the difficulty will affect the gameplay in various ways. First, with a higher difficulty setting the enemies will move towards the player at a faster pace. Additionally, stronger enemies will spawn more frequently on higher difficulty sections. Next, the points rewarded for killing enemies will be decreased as the difficulty increases. Finally, the player's health bar drastically decreases at higher difficulty sections.     
+In Terrene, the difficulty will affect the gameplay in various ways. First, with a higher difficulty setting the enemies will move towards the player at a faster pace. Additionally, stronger enemies will spawn more frequently on higher difficulty sections. Next, the points rewarded for killing enemies will be decreased as the difficulty increases. Finally, the player's health bar drastically decreases at higher difficulty sections.
+
+### How the Game Runs
+Terrene will run at a 1440x900 resolution on a Windows 10 computer. The graphics of the game will be displayed through Java FXML. The starting screen of the game will be interacted with through the player's character, creating an interactive type start screen. To begin the game the player simply has to move their character to the very top of the screen. In this interactive start screen the player can view the programmers who worked on this project, view how to play the game, a list of high scores and an option to select the difficulty.   
 
 
 ## Pencil Sketch
