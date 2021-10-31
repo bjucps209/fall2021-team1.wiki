@@ -2,13 +2,13 @@
 
 ## Introduction
 
-Terrene is a third person top down action adventure game. The user controls the character and can traverse different sections of the world. The goal is to find the enemies that spawn into different sections of the world, and increase the score by defeating those enemies. The user's character will engage in close melee combat with the enemies, and depending on the difficulty dodge ranged attacks from the enemy. The user can also explore the world to find easter eggs to increase their score and talk to various NPC's (Non-playable-characters). 
+Terrene is a third person top down action adventure game featuring real time combat. The user controls the character and can traverse different sections of the world. The goal is to find the enemies that spawn into different sections of the world, and increase the score by defeating those enemies. The user's character will engage in close melee combat with the enemies, and depending on the difficulty dodge ranged attacks from the enemy. The user can also explore the world to find easter eggs to increase their score and talk to various NPC's (Non-playable-characters). 
 
 
 ## Details
 
 ### Interacting With the World
-The user will control the character with the arrow keys and press other keys to interact with the world (talking to npc's, interacting with items, etc.).
+The user will control the character with the arrow keys and press other keys to interact with the world (talking to NPC's, interacting with items, etc.). Terrene, is a real time game. The player moves at a constant rate, rather than taking turns to move.
  
 ### How Scoring Works
 The score will increase with certain items found as well as the amount and type of enemies killed. The score will be tracked in a corner of the screen and displayed as a final score when the player is defeated.
@@ -26,7 +26,19 @@ Terrene will run at a 1440x900 resolution on a Windows 10 computer. The graphics
 ## Pencil Sketch
 ![Drawing](https://i.imgur.com/Kr70AS3.jpg)
 
-### Conclude with a bulleted list of features grouped under the following headings:
+## Basic functionality
+* Title Screen
+* About Screen
+* High Score Screen
+* Help Screen
+* Various Difficulty Levels
+* Sound Effects
+* Cheat Mode
+* Save/Load the State of the Game
 
-### Basic functionality
-Additional features to boost your score beyond the basic functionality level
+## Additional Features
+* Different Types of Enemies
+* Interactive World
+* Various Easter Eggs
+* Interactive Start Screen
+* Interactable NPC's
