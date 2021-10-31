@@ -8,7 +8,7 @@ Terrene is a third person top-down action-adventure game featuring real time com
 ## Details
 
 ### Interacting With the World
-The user will control the character with the arrow keys and press other keys to interact with the world (talking to NPC's, interacting with items, etc.). Terrene, is a real time game. The player moves at a constant rate, rather than taking turns to move.
+The user will control the character with the arrow keys and press other keys to interact with the world (talking to NPC's, interacting with items, etc.). Terrene is a real time game. The player moves at a constant rate, rather than taking turns to move.
  
 ### How Scoring Works
 The score will increase with certain items found as well as the amount and type of enemies killed. The score will be tracked in a corner of the screen and displayed as a final score when the player is defeated.
