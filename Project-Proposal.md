@@ -20,7 +20,8 @@ There are no "levels" in Terrene, but there are different sections of the world.
 In Terrene, the difficulty will affect the gameplay in various ways. First, with a higher difficulty setting the enemies will move towards the player at a faster pace. Additionally, stronger enemies will spawn more frequently on higher difficulty sections. Next, the points rewarded for killing enemies will be decreased as the difficulty increases. Finally, the player's health bar drastically decreases at higher difficulty sections.     
 
 
-### Include a neatly drawn pencil sketch of the proposed game screen, with key elements labeled. For tips on how to get this image into your wiki, watch this video.
+## Pencil Sketch
+![Drawing](https://i.imgur.com/Kr70AS3.jpg)
 
 ### Conclude with a bulleted list of features grouped under the following headings:
 
