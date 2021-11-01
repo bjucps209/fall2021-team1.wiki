@@ -43,4 +43,4 @@ Terrene will run at a 1440x900 resolution on a Windows 10 computer. The graphics
 * Interactive Start Screen
 * Interactable NPC's
 
-!(Game Logo)[https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png]
+![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
