@@ -27,7 +27,7 @@ Cheat mode will allow the player to interact with the world without being able t
 ### Computer Enemies
 All enemies in the world will default to a patrolling state. In this state they will simply walk back and forth waiting for the player to enter their field of vision. Once the player has entered their distance, each enemy will enter their specific attack state.
 
-Grunt type enemies will simply charge towards the player, attacking once they get close. 
+Grunt type enemies will simply charge towards the player, attacking once they get close. When the player attacks and hits a Grunt, the enemy will be pushed back a certain distance.
 
 Wizard type enemies will attempt to keep a certain distance from the player when they are not attacking. Once a Wizard shoots a projectile at the player, they will enter a recharge state where they will stand still for one second before entering their attack state again.
 
