@@ -13,7 +13,9 @@ The score will increase with certain items found as well as the amount and type 
 
 ### Difficulty Levels
 The first difficulty tier will be easy. In this tier the player will have the most health, while the enemies health will be drastically decreased. Along with the decreased health, the enemies will also move and hit slower to make it easier for the player to hit them and dodge their attacks. 
+
 The next tier is medium difficulty. This could be considered the default level for Terrene. The player and enemies will both have a reasonable amount of health and the enemies will move at roughly the same speed of the player. 
+
 The last tier of difficulty, hard presents the largest challenge to the player. In this tier, the player's health pool is extremely small while the enemies have large amounts of health. The enemies will move faster than the player and attack at a rapid pace.      
 
 ### Player Progression in the World
