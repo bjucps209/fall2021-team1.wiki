@@ -33,6 +33,7 @@ Wizard type enemies will attempt to keep a certain distance from the player when
 
 Juggernaut type enemies will slowly approach the player attacking once they are close enough. Once the Juggernaut has landed an attack, it will knock the player back and the Juggernaut will enter a frenzy state where it quickly charges the player to close in the distance created. After the Juggernaut reaches the player it enters its regular attack state again. The frenzy state will only trigger every third attack after the first frenzy.
 
-
+### Visual Assets
+#### Player
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
