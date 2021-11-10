@@ -35,5 +35,6 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 
 ### Visual Assets
 #### Player
+[!Player-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Front-Stationary-128x128.png)
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
