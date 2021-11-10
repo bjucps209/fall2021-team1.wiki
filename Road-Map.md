@@ -2,23 +2,39 @@
 
 ### Due: 11/17/2021
 
-| Feature | Type | Developer Assigned |
-|---------|------|--------------------|
-| Game Screen | Required | Andrew Fox |
-| Basic Gameplay | Required | Andrew Fox |
-| Save / Load Game | Required | Joshua Douglas |
-| High Score Screen | Required | David Goff |
+| Feature | Type | Developer Assigned | Status |
+|---------|------|--------------------|--------|
+| Game Screen | Required | Andrew Fox | Not Started |
+| Basic Gameplay | Required | Andrew Fox | In Progress |
+| Save / Load Game | Required | Joshua Douglas | In Progress |
+| High Score Screen | Required | David Goff | In Progress |
 
 
 
 # Beta
 ### Due: 12/04/2021
 
-| Feature | Type | Developer Assigned |
-|---------|------|--------------------|
+| Feature | Type | Developer Assigned | Status |
+|---------|------|--------------------|--------|
+| Difficulty | Required | Joshua Douglas | Not Started  |
+| Cheat Mode | Required | Joshua Douglas | Not Started  |
+| Scoring | Required | Andrew Fox | Not Started  |
+| Enemies | Required | Andrew Fox | Not Started  |
+| Sound Effects | Required | David Goff | Not Started  |
+| Title Screen | Required | David Goff | Not Started  |
+
+
 
 # Release Candidate
 ### Due: 12/07/2021
 
-| Feature | Type | Developer Assigned |
-|---------|------|--------------------|
+| Feature | Type | Developer Assigned | Status |
+|---------|------|--------------------|--------|
+| Help Screen | Required | David Goff | Not Started  |
+| About Screen | Required | David Goff | Not Started  |
+| Easter Eggs | Optional | David Goff | Not Started |
+| Juggernaut Enemy | Optional | Andrew Fox | Not Started | 
+| Interactable Items | Optional | Andrew Fox | Not Started | 
+| Interactable NPC's | Optional | Andrew Fox | Not Started | 
+| Interactive Start Screen | Optional | Joshua Douglas | Not Started|   
+| Wif
