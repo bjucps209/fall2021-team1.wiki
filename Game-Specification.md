@@ -49,11 +49,16 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <br>
 
 #### Grunt
-![Grunt-
-![Grunt-
-![Grunt-
-![Grunt-
+![Grunt-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Front-Stationary-128x128.png)
+![Grunt-Back](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Back-Stationary-128x128.png)
+![Grunt-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Left-Stationary-128x128.png)
+![Grunt-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Right-Stationary-128x128.png)
 
-![Grunt-
+![Grunt-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Front-Walking-128x128.gif)
+![Grunt-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Back-Walking-128x128.gif)
+![Grunt-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Left-Walking-128x128.gif)
+![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Right-Walking-128x128.gif)
+
+![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Death-128x128.gif)
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
