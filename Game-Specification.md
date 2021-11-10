@@ -46,5 +46,10 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)  
 
 ![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
+<br>
+
+#### Grunt
+![Grunt-
+![Grunt-
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
