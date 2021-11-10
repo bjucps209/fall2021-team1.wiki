@@ -16,3 +16,8 @@ This method will take the current array list of high scores and save them into a
 ## File Data Order
 `{Playername}:{Score}, {Playername}:{Score}, ...`
  
+## Design Review
+Date: 11/09/21  
+Time: 11:27 pm  
+Reviewer: Joshua Douglas  
+
