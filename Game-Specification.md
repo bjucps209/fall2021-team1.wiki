@@ -1,8 +1,5 @@
 # Terrene Game Specification
 
-## Assets
-
-
 ## Details
 
 ### Controls
@@ -33,7 +30,7 @@ Wizard type enemies will attempt to keep a certain distance from the player when
 
 Juggernaut type enemies will slowly approach the player attacking once they are close enough. Once the Juggernaut has landed an attack, it will knock the player back and the Juggernaut will enter a frenzy state where it quickly charges the player to close in the distance created. After the Juggernaut reaches the player it enters its regular attack state again. The frenzy state will only trigger every third attack after the first frenzy.
 
-### Visual Assets
+## Visual Assets
 #### Player
 ![Player-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Front-Stationary-128x128.png)
 ![Plyer-Back](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Back-Stationary-128x128.png)
