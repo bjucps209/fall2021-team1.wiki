@@ -43,6 +43,7 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)  
 <br>
 ![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Attack-128x128.gif"/>
 <br>
 
 #### Grunt
@@ -57,6 +58,8 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Right-Walking-128x128.gif)
 <br>
 ![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Death-128x128.gif)
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Attack-128x128.gif"/>
+<br>
 
 #### Objects
 ![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
