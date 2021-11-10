@@ -51,5 +51,9 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 #### Grunt
 ![Grunt-
 ![Grunt-
+![Grunt-
+![Grunt-
+
+![Grunt-
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
