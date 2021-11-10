@@ -77,5 +77,28 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Well](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Well-256x256.png)
 <br>
 ![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
+<br>
+
+#### World Map
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-LumberYard-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-ForestEdge-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-WheatField-1440x900.png" alt="Start-Area" width="360"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-RunDown-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-VillageSquare-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Lake-1440x900.png" alt="Start-Area" width="360"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-GrassyPlains-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Pathways-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Graveyard-1440x900.png" alt="Start-Area" width="360"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-StartArea-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" alt="Start-Area" width="360"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-AboutArea-1440x900.png" alt="Start-Area" width="360"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" alt="Start-Area" width="360"/>
+
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
