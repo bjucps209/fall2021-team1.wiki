@@ -1,6 +1,4 @@
-# World
-
-## Methods:
+## World Methods:
 
 ### save()
 
@@ -18,15 +16,13 @@ New entities are added to the world.
 
 Takes in a line of saved data and creates the specified entity with the same properties.
 
-# Entity
-
-## Methods:
+## Entity Methods:
 
 ### serialize()
 
 Creates and returns a string containing the entity's data.
 
-# Save File
+## Save File
 
 Curly braces represent placeholder values.
 
