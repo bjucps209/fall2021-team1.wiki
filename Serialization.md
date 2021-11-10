@@ -1,5 +1,36 @@
 # World
 
-## Save()
+## Methods:
 
-## Load()
+### save()
+
+Saves the game by calling serialize() on all entities in the world and adding the resulting strings to a text file.
+Each line will represent one entity. Also saves the player data (score, health, etc.) to a the first line.
+See the save file documentation below for a more detailed representation.
+
+### load()
+
+Loads the game from the save file, if it exists.
+Will create a new object from each line of saved data using the deserialize(String data) function.
+
+### deserialize(String data)
+
+Takes in a line of saved data and creates the specified entity with the same properties. Adds the entity to the world.
+
+# Entity
+
+## Methods:
+
+### serialize()
+
+Creates and returns a string containing the entity's data.
+
+# Save File
+
+Curly braces represent placeholder values.
+
+```
+[Player:{SCORE}:{X}:{Y}:{HEALTH}:{DAMAGE}:{SPEED}:{DIRECTION}]
+[Entity:{X}:{Y}:{IMAGE}]
+[{ENEMY_TYPE}:{DIFFICULTY}:{X}:{Y}:{HEALTH}:{DAMAGE}:{SPEED}:{DIRECTION}]
+```
