@@ -82,6 +82,11 @@ Methods:
 * handleAttack(damage) - Calls an enemy's handleDamage method if the player attacks and an enemy is within range.
 * move() - Moves the player based on its speed and direction.
 
+### Design Review
+* 11/9/2021 9:15 PM 
+* Reviewer: David Goff
+* No changes suggested
+
 
 
 
