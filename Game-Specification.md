@@ -6,14 +6,14 @@
 The user will control the character with the arrow keys and press other keys to interact with the world (talking to NPC's, interacting with items, etc.). The space key will allow the player to attack, swinging their sword in whatever direction they are facing. The Z key will be used to talk to NPC's or interact with objects in the world.
  
 ### How Scoring Works
-The score will increase with certain items found as well as the amount and type of enemies killed. As the difficulty is increased, the amount of points per enemy killed will increase as well. The score will be tracked in a corner of the screen and displayed as a final score when the player is defeated. A high score screen will be available to the player on the starting screen.
+The score will increase with certain items found as well as the amount and type of enemies killed. As the difficulty is increased, the amount of points per enemy killed will increase as well. For example, killing a Grunt will award the player 100 points. Killing a Wizard will award the player 500 points. Finally, killing a Juggernaut will award the player 1000 points. Picking up a collectable item will award the player 50 points. The score will be tracked in a corner of the screen and displayed as a final score when the player is defeated. A high score screen will be available to the player on the starting screen.
 
 ### Difficulty Levels
-The first difficulty tier will be easy. In this tier the player will have the most health, while the enemies health will be drastically decreased. Along with the decreased health, the enemies will also move and hit slower to make it easier for the player to hit them and dodge their attacks. Harder types of enemies will rarely spawn into the world. 
+The first difficulty tier will be easy. In this tier the player will have the ten hearts of health, Grunts will have only two hearts of health, Wizards will have one heart of health, and Juggernauts will have five hearts of health. Along with the decreased health, the enemies will also move slower to make it easier for the player to hit them and dodge their attacks. Harder types of enemies will rarely spawn into the world. 
 
-The next tier is medium difficulty. This could be considered the default level for Terrene. The player and enemies will both have a reasonable amount of health and the enemies will move at roughly the same speed of the player. Stronger enemies will spawn into the world at a reasonable rate.
+The next tier is medium difficulty. This could be considered the default level for Terrene. In this tier the player will have eight hearts of health. Grunts will have three hearts of health, Wizards will have two hearts of health, and Juggernauts will have seven hearts of health. Stronger enemies will spawn into the world at a reasonable rate.
 
-The last tier of difficulty, hard presents the largest challenge to the player. In this tier, the player's health pool is extremely small while the enemies have large amounts of health. The enemies will move faster than the player and attack at a rapid pace. Finally, in the hard tier stronger types of enemies will spawn more frequently to create a challenge for the player.      
+The last tier of difficulty, hard presents the largest challenge to the player. In this tier, the player has five hearts of health. while the enemies have large amounts of health. Grunts will have four hearts of health, Wizards will have three hearts of health, and Juggernauts will have ten hearts of health The enemies will move toward the player at a rapid pace. Finally, in the hard tier stronger types of enemies will spawn more frequently to create a challenge for the player.
 
 ### Player Progression in the World
 There are no "levels" in Terrene, but there are different sections of the world. The world is a 3x3 grid that the user can explore, but cannot go past the borders on the edge of the world. The location of the cell in the grid that the player is on will be tracked on screen so that the user has reference of where he is in the world. While exploring this world, the user will periodically be given notifications on locations of enemy spawns. 
@@ -26,7 +26,7 @@ All enemies in the world will default to a patrolling state. In this state they 
 
 Grunt type enemies will simply charge towards the player, attacking once they get close. When the player attacks and hits a Grunt, the enemy will be pushed back a certain distance.
 
-Wizard type enemies will attempt to keep a certain distance from the player when they are not attacking. Once a Wizard shoots a projectile at the player, they will enter a recharge state where they will stand still for one second before entering their attack state again.
+Wizard type enemies will attempt to keep a certain distance from the player when they are not firing a projectile. Once a Wizard shoots a projectile at the player, they will enter a recharge state where they will stand still for one second before entering their attack state again.
 
 Juggernaut type enemies will slowly approach the player attacking once they are close enough. Once the Juggernaut has landed an attack, it will knock the player back and the Juggernaut will enter a frenzy state where it quickly charges the player to close in the distance created. After the Juggernaut reaches the player it enters its regular attack state again. The frenzy state will only trigger every third attack after the first frenzy.
 
