@@ -35,10 +35,10 @@ Variables:
 * entityType - EntityType passed to parents constructor.
 
 Methods:
-scanArea(x,y) - Scans a small radius for the player.
-handleDamage(damage) - Decrements the Enemy's health when attacked.
-handleAttack(damage) - Calls the player's handleDamage method if the player is within range.
-move() - Moves the enemy based on its direction and speed.
+* scanArea(x,y) - Scans a small radius for the player.
+* handleDamage(damage) - Decrements the Enemy's health when attacked.
+* handleAttack(damage) - Calls the player's handleDamage method if the player is within range.
+* move() - Moves the enemy based on its direction and speed.
 
 ### Grunt
 Grunt type enemy, inherits from Enemy.
