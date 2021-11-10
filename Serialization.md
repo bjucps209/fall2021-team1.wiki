@@ -22,12 +22,12 @@ Takes in a line of saved data and creates the specified entity with the same pro
 
 Creates and returns a string containing the entity's data.
 
-## Save File
-
-Curly braces represent placeholder values.
+## Save File:
 
 ```
 [Player:{SCORE}:{X}:{Y}:{HEALTH}:{DAMAGE}:{SPEED}:{DIRECTION}]
 [Entity:{X}:{Y}:{IMAGE}]
 [{ENEMY_TYPE}:{DIFFICULTY}:{X}:{Y}:{HEALTH}:{DAMAGE}:{SPEED}:{DIRECTION}]
 ```
+
+*Curly braces represent placeholder values.*
