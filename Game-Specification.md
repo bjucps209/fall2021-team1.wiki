@@ -86,6 +86,7 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 
 #### World Map
 (It is intended for there to be unseen space between cells so the map cells are not to be thought of as flush together in the game.)
+<br>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-LumberYard-1440x900.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-ForestEdge-1440x900.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-WheatField-1440x900.png" width="180"/>
