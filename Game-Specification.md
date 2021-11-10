@@ -75,6 +75,10 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <br>
 ![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
 <br>
+#### Health
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/UI/PNG/UI-Heart-128x128.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/UI/PNG/UI-HeartGone-128x128.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/UI/GIF/UI-HeartLosing-128x128.gif"/>
 
 #### World Map
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-LumberYard-1440x900.png" width="180"/>
