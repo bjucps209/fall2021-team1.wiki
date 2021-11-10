@@ -28,7 +28,7 @@ Variables:
 * isInteractable - If the entity can be interacted with. 
 
 Methods:
-* move() - Moves the player based on its speed and direction.
+* move() - Moves the entity based on its speed and direction.
 
 ### Enemy
 The class for enemy type entities. Inherits from Entity. 
