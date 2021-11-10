@@ -100,5 +100,11 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-AboutArea-1440x900.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
 
+#### Demo World Maps
+This showcases what some of the areas of the map could look like with objects arranged on them.
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/Demo%20PNGs/Demo-Graveyard.png" width="360"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/Demo%20PNGs/Demo-StartArea.png" width="360"/>
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
