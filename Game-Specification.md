@@ -39,12 +39,12 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Plyer-Back](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Back-Stationary-128x128.png)
 ![Player-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Left-Stationary-128x128.png)
 ![Player-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Right-Stationary-128x128.png)  
-
+<br>
 ![Player-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Front-Walking-128x128.gif)
 ![Player-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Back-Walking-128x128.gif)
 ![Player-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Left-Walking-128x128.gif)
 ![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)  
-
+<br>
 ![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
 <br>
 
@@ -53,12 +53,29 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Grunt-Back](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Back-Stationary-128x128.png)
 ![Grunt-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Left-Stationary-128x128.png)
 ![Grunt-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Right-Stationary-128x128.png)
-
+<br>
 ![Grunt-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Front-Walking-128x128.gif)
 ![Grunt-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Back-Walking-128x128.gif)
 ![Grunt-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Left-Walking-128x128.gif)
 ![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Right-Walking-128x128.gif)
-
+<br>
 ![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Death-128x128.gif)
+
+#### Objects
+![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
+![Diagonal-Sign-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-DSign-Right-64x64.png)
+![Sign-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-FSign-64x64.png)
+![Gravestone](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Gravestone-64x64.png)
+<br>
+![Gate-Arch](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-GateArch-256x256.png)
+![Gate-Posts](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-GatePosts-256x256.png)
+![Horizontal-Fence](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-HFence-256x256.png)
+![Vertical-Fence](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-VFence-256x256.png)
+<br>
+![Tree](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Tree-256x256.png)
+![Tree-Stump](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Stump-256x256.png)
+![Well](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Well-256x256.png)
+<br>
+![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
 
 ![Game Logo](https://cdn.discordapp.com/attachments/904446708031828048/904553427584036964/Final_Logo.png)
