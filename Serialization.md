@@ -11,11 +11,12 @@ See the save file documentation below for a more detailed representation.
 ### load()
 
 Loads the game from the save file, if it exists.
-Will create a new object from each line of saved data using the deserialize(String data) function.
+Will create a new entity from each line of saved data using the deserialize(String data) function.
+New entities are added to the world.
 
 ### deserialize(String data)
 
-Takes in a line of saved data and creates the specified entity with the same properties. Adds the entity to the world.
+Takes in a line of saved data and creates the specified entity with the same properties.
 
 # Entity
 
