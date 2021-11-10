@@ -36,5 +36,5 @@
 | Juggernaut Enemy | Optional | Andrew Fox | Not Started | 
 | Interactable Items | Optional | Andrew Fox | Not Started | 
 | Interactable NPC's | Optional | Andrew Fox | Not Started | 
-| Interactive Start Screen | Optional | Joshua Douglas | Not Started|   
-| Wif
+| Interactive Start Screen | Optional | Joshua Douglas | Not Started |   
+| Wizard Enemy | Optional | Joshua Douglas | Not Started | 
