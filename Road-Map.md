@@ -10,6 +10,9 @@
 | Save / Load Game | Required | Joshua Douglas | In Progress |
 | Cheat Mode | Required | Joshua Douglas | Not Started  |
 | High Score Screen | Required | David Goff | In Progress |
+| Title Screen | Required | David Goff | Not Started  |
+| Help Screen | Required | David Goff | Not Started  |
+| About Screen | Required | David Goff | Not Started  |
 
 
 
@@ -20,13 +23,14 @@
 |---------|------|--------------------|--------|
 | Difficulty | Required | Joshua Douglas | Not Started  |
 | Interactable Items | Optional | Joshua Douglas | Not Started | 
+| Screen Switching | Required | Joshua Douglas | Not Started |
 | Scoring | Required | Andrew Fox | Not Started  |
 | Interactable NPC's | Optional | Andrew Fox | Not Started |
-| Juggernaut Enemy | Optional | Andrew Fox | Not Started | 
+| Juggernaut Enemy | Optional | Andrew Fox | Not Started |
+| Collision | Required | Andrew Fox | Not Started |
 | Sound Effects | Required | David Goff | Not Started  |
-| Title Screen | Required | David Goff | Not Started  |
-| Help Screen | Required | David Goff | Not Started  |
-| About Screen | Required | David Goff | Not Started  |
+
+
 
 
 
