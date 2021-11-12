@@ -5,4 +5,4 @@
 | 11/11/2021| 30 mins | Read up on and implemented backgrounds for JavaFX |
 
 
-Total Time Spent: 5 1/2 hours
+Total Time Spent: 5 hours 30 minutes
