@@ -8,6 +8,7 @@
 | Basic Gameplay | Required | Andrew Fox | In Progress |
 | Grunt Enemy | Required | Andrew Fox | Not Started  |
 | Save / Load Game | Required | Joshua Douglas | In Progress |
+| Cheat Mode | Required | Joshua Douglas | Not Started  |
 | High Score Screen | Required | David Goff | In Progress |
 
 
@@ -18,7 +19,6 @@
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
 | Difficulty | Required | Joshua Douglas | Not Started  |
-| Cheat Mode | Required | Joshua Douglas | Not Started  |
 | Interactable Items | Optional | Joshua Douglas | Not Started | 
 | Scoring | Required | Andrew Fox | Not Started  |
 | Interactable NPC's | Optional | Andrew Fox | Not Started |
