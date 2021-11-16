@@ -4,7 +4,7 @@
 
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
-| Game Screen | Required | Andrew Fox | Not Started |
+| Game Screen | Required | Andrew Fox | In Progress |
 | Basic Gameplay | Required | Andrew Fox | In Progress |
 | Grunt Enemy | Required | Andrew Fox | Not Started  |
 | Save / Load Game | Required | Joshua Douglas | In Progress |
