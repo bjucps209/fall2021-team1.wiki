@@ -4,15 +4,12 @@
 
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
-| Game Screen | Required | Andrew Fox | In Progress |
-| Basic Gameplay | Required | Andrew Fox | In Progress |
-| Grunt Enemy | Required | Andrew Fox | Not Started  |
+| Game Screen | Required | Andrew Fox | Completed |
+| Basic Gameplay | Required | Andrew Fox | Completed |
+| Interactable NPC's | Optional | Andrew Fox | Completed |
 | Save / Load Game | Required | Joshua Douglas | In Progress |
-| Cheat Mode | Required | Joshua Douglas | Not Started  |
-| High Score Screen | Required | David Goff | In Progress |
-| Title Screen | Required | David Goff | Not Started  |
-| Help Screen | Required | David Goff | Not Started  |
-| About Screen | Required | David Goff | Not Started  |
+| About Screen | Required | David Goff | Completed  |
+| Title Screen | Required | David Goff | Completed  |
 
 
 
@@ -24,11 +21,14 @@
 | Difficulty | Required | Joshua Douglas | Not Started  |
 | Interactable Items | Optional | Joshua Douglas | Not Started | 
 | Screen Switching | Required | Joshua Douglas | Not Started |
+| Cheat Mode | Required | Joshua Douglas | Not Started  |
 | Scoring | Required | Andrew Fox | Not Started  |
-| Interactable NPC's | Optional | Andrew Fox | Not Started |
 | Juggernaut Enemy | Optional | Andrew Fox | Not Started |
+| Grunt Enemy | Required | Andrew Fox | In Progress  |
 | Collision | Required | Andrew Fox | Not Started |
 | Sound Effects | Required | David Goff | Not Started  |
+| High Score Screen | Required | David Goff | In Progress |
+| Help Screen | Required | David Goff | In progress  |
 
 
 
