@@ -1,9 +1,9 @@
-## World Methods:
+## Serialize Methods:
 
-### save()
+### save(ArrayList<Entity>)
 
-Saves the game by calling serialize() on all entities in the world and adding the resulting strings to a text file.
-Each line will represent one entity. Also saves the player data (score, health, etc.) to a the first line.
+Saves the game by calling serialize() on all entities in the provided list and adding the resulting strings to a text file.
+Each line will represent one entity. Also saves the world and player data (score, health, location, etc.) to a the first line.
 See the save file documentation below for a more detailed representation.
 
 ### load()
@@ -16,20 +16,16 @@ New entities are added to the world.
 
 ### serialize()
 
-Creates and returns a string containing the entity's data.
-
-### deserialize(String data)
-
-Takes in a line of saved data and creates the specified entity with the same properties.
+Creates and returns a string containing the entity's data. The format of the string is unique to each entity. For example, see the template save file below.
 
 ## Save File:
 
 ```
-[world:{MAP_LOCATION}]
-[player:{SCORE}:{X}:{Y}:{HEALTH}:{DAMAGE}:{SPEED}:{DIRECTION}]
-[npc:{X}:{Y}]
-[item:{X}:{Y}]
-[{ENEMY_TYPE}:{DIFFICULTY}:{X}:{Y}:{HEALTH}:{DAMAGE}:{SPEED}:{DIRECTION}]
+WORLD::{DIFFICULTY_LEVEL}::{MAP_LOCATION}::{SCORE}
+PLAYER::{X}::{Y}:{HEALTH}::{DAMAGE}::{SPEED}
+NPC::{X}::{Y}::{MESSAGE}
+ITEM::{X}::{Y}::{MESSAGE}::{SCORE_INCREASE}
+{ENEMY_TYPE}::{X}::{Y}:{HEALTH}
 ```
 
-*Curly braces represent placeholder values.*
+*Curly braces represent placeholder values. Newline characters in messages are replaced with █ before being saved. On loading, newline characters are reinserted.*
