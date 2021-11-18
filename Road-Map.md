@@ -7,7 +7,7 @@
 | Game Screen | Required | Andrew Fox | Completed |
 | Basic Gameplay | Required | Andrew Fox | Completed |
 | Interactable NPC's | Optional | Andrew Fox | Completed |
-| Save / Load Game | Required | Joshua Douglas | In Progress |
+| Save / Load Game | Required | Joshua Douglas | Completed |
 | About Screen | Required | David Goff | Completed  |
 | Title Screen | Required | David Goff | Completed  |
 
