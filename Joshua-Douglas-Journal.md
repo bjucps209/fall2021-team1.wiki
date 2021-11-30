@@ -7,6 +7,7 @@
 | 11/23/2021 | 0:15 | Fixed bug related to removing entities from the world in method updateWorld. |
 | 11/27/2021 | 0:15 | Fixed bug related to player movement animation switching. |
 | 11/29/2021 | 1:00 | Leaderboard changes. |
+| 11/29/2021 | 1:30 | Collision and player attack changes/implementation. |
 
 
-Total Time Spent: 11:15
+Total Time Spent: 12:45
