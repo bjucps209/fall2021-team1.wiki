@@ -6,6 +6,7 @@
 | 11/17/2021 | 5:00 | Finished changes to Entity. Finished saving system and worked on load system (only missing unit tests now). |
 | 11/23/2021 | 0:15 | Fixed bug related to removing entities from the world in method updateWorld. |
 | 11/27/2021 | 0:15 | Fixed bug related to player movement animation switching. |
+| 11/29/2021 | 1:00 | Leaderboard changes. |
 
 
-Total Time Spent: 10:15
+Total Time Spent: 11:15
