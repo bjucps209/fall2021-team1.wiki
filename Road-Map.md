@@ -26,7 +26,7 @@
 | Screen Switching | Required | Andrew Fox | Completed |
 | Juggernaut Enemy | Optional | Andrew Fox | Not Started |
 | Grunt Enemy | Required | Andrew Fox | In Progress  |
-| Sound Effects | Required | David Goff | Not Started  |
+| Sound Effects | Required | David Goff | In Progress  |
 | High Score Screen | Required | David Goff | In Progress |
 | Help Screen | Required | David Goff | In progress  |
 
