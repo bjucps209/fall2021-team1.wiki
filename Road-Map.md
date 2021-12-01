@@ -40,5 +40,4 @@
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
 | Easter Eggs | Optional | David Goff | Not Started |
-| Interactive Start Screen | Optional | Joshua Douglas | Not Started |   
 | Wizard Enemy | Optional | Andrew Fox | Not Started | 
