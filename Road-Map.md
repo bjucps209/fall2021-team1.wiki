@@ -18,17 +18,18 @@
 
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
-| Difficulty | Required | Joshua Douglas | Not Started  |
 | Cheat Mode | Required | Joshua Douglas | Not Started  |
 | Collision | Required | Joshua Douglas | In Progress |
 | Interactable Items | Optional | Andrew Fox | Completed | 
 | Scoring | Required | Andrew Fox | Completed  |
 | Screen Switching | Required | Andrew Fox | Completed |
-| Juggernaut Enemy | Optional | Andrew Fox | Not Started |
-| Grunt Enemy | Required | Andrew Fox | In Progress  |
+| Juggernaut Enemy | Optional | Andrew Fox | In Progress |
+| Difficulty | Required | Andrew Fox | In Progress |
+| Grunt Enemy | Required | Andrew Fox | Completed |
 | Sound Effects | Required | David Goff | In Progress  |
 | High Score Screen | Required | David Goff | In Progress |
 | Help Screen | Required | David Goff | In progress  |
+| Death Screen | Required | David Goff | Not Started | 
 
 
 
