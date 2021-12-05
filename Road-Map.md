@@ -18,18 +18,15 @@
 
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
-| Cheat Mode | Required | Joshua Douglas | In Progress |
+| Cheat Mode | Required | Joshua Douglas | Completed |
 | Collision | Required | Joshua Douglas | Completed |
 | Interactable Items | Optional | Andrew Fox | Completed | 
 | Scoring | Required | Andrew Fox | Completed  |
 | Screen Switching | Required | Andrew Fox | Completed |
 | Juggernaut Enemy | Optional | Andrew Fox | Completed |
 | Grunt Enemy | Required | Andrew Fox | Completed |
-| Sound Effects | Required | David Goff | In Progress  |
 | Help Screen | Required | David Goff | Completed  |
 | Death Screen | Required | David Goff | Completed | 
-
-
 
 
 
@@ -39,6 +36,7 @@
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
 | Difficulty | Required | Andrew Fox | In Progress |
+| Sound Effects | Required | David Goff | In Progress  |
 | High Score Screen | Required | David Goff | In Progress |
 | Easter Eggs | Optional | David Goff | Not Started |
 | Wizard Enemy | Optional | Joshua Douglas | Not Started | 
