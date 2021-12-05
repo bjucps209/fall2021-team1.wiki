@@ -9,5 +9,6 @@
 | 11/29/2021 | 1:00 | Leaderboard changes. |
 | 12/1/2021 | 1:30 | Collision and player attack changes/implementation. |
 | 12/3/2021 | 6:30 | Collision, bugfixes, etc. (Collision is still broken). |
+| 12/4/2021 | 7:00 | Collision fixed, knockback and cheat mode added, more bugfixing. |
 
-Total Time Spent: 19:15
+Total Time Spent: 26:15
