@@ -14,6 +14,8 @@ David's Game Project Time Journal:
 	* Work Day (12/3) - 2 hours
 	* Leaderboard and HighScore Unit Tests (12/3) - 1 hour
 	* Game Over, Difficulty Selection, Gamertag Screen (12/3) - 3.5 hours
+* Final Release:
+	* Wizard Assets (12/5) - 3.5 hours
 
 
-Total: 36 hrs. 5 min.
+Total: 39 hrs. 35 min.
