@@ -24,6 +24,7 @@ David's Game Project Time Journal:
 	* Button Clicks (12/6) - 15 minutes
 	* HIGHSCORES.txt Creation Method (12/7) - 20 minutes
 	* Leaderboard.process() rework (12/7) - 20 minutes
+	* Added sounds (12/7) - 15 minutes
 
 
-Total: 44 hrs. 30 min.
+Total: 44 hrs. 45 min.
