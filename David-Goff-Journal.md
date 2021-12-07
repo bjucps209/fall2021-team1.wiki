@@ -22,7 +22,8 @@ David's Game Project Time Journal:
 	* Finished GameOver Screen (12/6) - 1 hour
 	* Credits Section (12/6) - 1 hour
 	* Button Clicks (12/6) - 15 minutes
-	* HIGHSCORES.txt Creation Method - 20 minutes
+	* HIGHSCORES.txt Creation Method (12/7) - 20 minutes
+	* Leaderboard.process() rework (12/7) - 20 minutes
 
 
-Total: 44 hrs. 10 min.
+Total: 44 hrs. 30 min.
