@@ -37,6 +37,6 @@
 |---------|------|--------------------|--------|
 | Difficulty | Required | Andrew Fox | In Progress |
 | Sound Effects | Required | David Goff | In Progress  |
-| High Score Screen | Required | David Goff | In Progress |
+| High Score Screen | Required | David Goff | Completed |
 | Easter Eggs | Optional | David Goff | In Progress |
 | Wizard Enemy | Optional | Joshua Douglas | Not Started | 
