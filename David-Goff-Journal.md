@@ -18,9 +18,9 @@ David's Game Project Time Journal:
 	* Wizard Assets (12/5) - 3.5 hours
 	* Coin (12/6) - 10 minutes
 	* Work Day (12/6) - 50 minutes
-	* Start Screen HighScores - 1 hour
-	* Finished GameOver Screen - 1 hour
-	* Credits Section - 1 hour
+	* Start Screen HighScores (12/6) - 1 hour
+	* Finished GameOver Screen (12/6) - 1 hour
+	* Credits Section (12/6) - 1 hour
 
 
 Total: 43 hrs. 35 min.
