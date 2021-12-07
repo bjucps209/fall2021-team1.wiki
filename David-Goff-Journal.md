@@ -21,6 +21,7 @@ David's Game Project Time Journal:
 	* Start Screen HighScores (12/6) - 1 hour
 	* Finished GameOver Screen (12/6) - 1 hour
 	* Credits Section (12/6) - 1 hour
+	* Button Clicks (12/6) - 15 minutes
 
 
-Total: 43 hrs. 35 min.
+Total: 43 hrs. 50 min.
