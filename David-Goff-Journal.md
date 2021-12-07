@@ -16,6 +16,11 @@ David's Game Project Time Journal:
 	* Game Over, Difficulty Selection, Gamertag Screen (12/3) - 3.5 hours
 * Final Release:
 	* Wizard Assets (12/5) - 3.5 hours
+	* Coin (12/6) - 10 minutes
+	* Work Day (12/6) - 50 minutes
+	* Start Screen HighScores - 1 hour
+	* Finished GameOver Screen - 1 hour
+	* Credits Section - 1 hour
 
 
-Total: 39 hrs. 35 min.
+Total: 43 hrs. 35 min.
