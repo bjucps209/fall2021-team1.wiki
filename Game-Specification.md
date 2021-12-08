@@ -120,6 +120,19 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HelpBtn2-312x80.png" width="156"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-CreditsBtn2-312x80.png" width="156"/>
 <br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-SubmitBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-BackBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-EasyBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-MediumBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HardBtn1-312x80.png" width="156"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-SubmitBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-BackBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-EasyBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-MediumBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HardBtn2-312x80.png" width="156"/>
+<br>
+
 
 #### Objects
 ![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
