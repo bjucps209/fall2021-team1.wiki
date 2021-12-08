@@ -44,7 +44,7 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <br>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Front-Attack-128x128.gif"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Back-Attack-128x128.gif"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Left-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Attack-Left-128x128.gif"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Right-Attack-128x128.gif"/>
 <br>
 ![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
