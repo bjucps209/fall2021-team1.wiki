@@ -80,7 +80,7 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Jugg-Left-Attack](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Left-Attack-192x192.gif)
 ![Jugg-Right-Attack](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Right-Attack-192x192.gif)
 <br>
-![Jugg-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Jugg/GIF/Jugg-Death-192x192.gif)
+![Jugg-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Death-192x192.gif)
 <br>
 
 #### Objects
