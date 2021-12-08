@@ -194,6 +194,13 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/1-hearts.png"/>
 <br>
 <br>
+#### Help Menu
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Help/PNG/Help-Move-156x88.png" />
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Help/PNG/Help-Attack-156x88.png" />
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Help/PNG/Help-Interact-156x88.png" />
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Help/PNG/Help-Travel-156x88.png" />
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Help/PNG/Help-Pause-156x88.png" />
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Help/PNG/Help-Cheat-156x88.png" />
 
 #### World Map
 <br>
