@@ -171,25 +171,25 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
 <br>
 #### Health
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/1-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/2-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/3-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/4-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/5-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/6-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/7-hearts.png"/>
-<br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/8-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/10-hearts.png"/>
 <br>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/9-hearts.png"/>
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/10-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/8-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/7-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/6-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/5-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/4-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/3-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/2-hearts.png"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/1-hearts.png"/>
 <br>
 <br>
 
