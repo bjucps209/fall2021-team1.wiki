@@ -158,6 +158,8 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Diagonal-Sign-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Right-64x64.png)
 ![Sign-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-FSign-64x64.png)
 ![Gravestone](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-Gravestone-64x64.png)
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Coin/GIF/Coin-68x68.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/EasterEggs/PNG/Snail-64x64.png"/>
 <br>
 ![Gate-Arch](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-GateArch-256x256.png)
 ![Gate-Posts](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-GatePosts-256x256.png)
