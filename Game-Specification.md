@@ -171,9 +171,13 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
 <br>
 #### Health
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-Heart-128x128.png"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/GIF/UI-HeartLosing-128x128.gif"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HeartGone-128x128.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-1-hearts.png"/>
 <br>
 
 #### World Map
