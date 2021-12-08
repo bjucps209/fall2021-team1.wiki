@@ -1,3 +1,5 @@
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Title%20Screen.jpg"/>
+<br>
 Welcome to the Fall 2021 CpS 209 Team 1 wiki page! Below are links to the various documents involved in the Terrene project. 
 
 [Project Proposal](https://github.com/bjucps209/fall2021-team1/wiki/Project-Proposal)
