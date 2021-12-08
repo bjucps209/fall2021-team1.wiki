@@ -11,6 +11,7 @@
 | 12/2/2021 | 7 hours | Decided on enemy spawn zones, finished enemy graphical implementation, began Juggernaut enemy. |
 | 12/3/2021 | 4 hours | Finished Juggernaut enemy, worked on graphical implementation of Juggernaut |
 | 12/4/2021 | 2 hours | General bug fixes |
+| 12/7/2021 | 4 hours | Added some sound effects, easter eggs, general polishing and bugfixes |
 
 
-Total Time Spent: 44:30
+Total Time Spent: 48:30
