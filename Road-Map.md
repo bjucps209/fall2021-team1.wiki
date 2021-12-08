@@ -35,8 +35,8 @@
 
 | Feature | Type | Developer Assigned | Status |
 |---------|------|--------------------|--------|
-| Difficulty | Required | Andrew Fox | In Progress |
-| Sound Effects | Required | David Goff | In Progress  |
+| Difficulty | Required | Andrew Fox | Completed |
+| Easter Eggs | Optional | Andrew Fox | Completed |
+| Sound Effects | Required | David Goff | Completed  |
 | High Score Screen | Required | David Goff | Completed |
-| Easter Eggs | Optional | David Goff | In Progress |
-| Wizard Enemy | Optional | Joshua Douglas | Not Started | 
+| Wizard Enemy | Optional | Joshua Douglas | In Progress | 
