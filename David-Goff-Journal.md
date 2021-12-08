@@ -25,6 +25,8 @@ David's Game Project Time Journal:
 	* HIGHSCORES.txt Creation Method (12/7) - 20 minutes
 	* Leaderboard.process() rework (12/7) - 20 minutes
 	* Added sounds (12/7) - 15 minutes
+	* Work Day (12/7) - 45 minutes
+	* Bug Fixing (12/7) - 3 hours
 
 
-Total: 44 hrs. 45 min.
+Total: 48 hrs. 30 min.
