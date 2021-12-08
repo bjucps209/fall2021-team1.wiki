@@ -32,76 +32,75 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 
 ## Visual Assets
 #### Player
-![Player-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Front-Stationary-128x128.png)
-![Plyer-Back](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Back-Stationary-128x128.png)
-![Player-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Left-Stationary-128x128.png)
-![Player-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/PNG/Player-Right-Stationary-128x128.png)  
+![Player-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/PNG/Player-Front-Stationary-128x128.png)
+![Plyer-Back](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/PNG/Player-Back-Stationary-128x128.png)
+![Player-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/PNG/Player-Left-Stationary-128x128.png)
+![Player-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/PNG/Player-Right-Stationary-128x128.png)  
 <br>
-![Player-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Front-Walking-128x128.gif)
-![Player-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Back-Walking-128x128.gif)
-![Player-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Left-Walking-128x128.gif)
-![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)  
+![Player-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Front-Walking-128x128.gif)
+![Player-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Back-Walking-128x128.gif)
+![Player-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Left-Walking-128x128.gif)
+![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)  
 <br>
-![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Player/GIF/Player-Attack-128x128.gif"/>
+![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Attack-128x128.gif"/>
 <br>
 
 #### Grunt
-![Grunt-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Front-Stationary-128x128.png)
-![Grunt-Back](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Back-Stationary-128x128.png)
-![Grunt-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Left-Stationary-128x128.png)
-![Grunt-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/PNG/Grunt-Right-Stationary-128x128.png)
+![Grunt-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/PNG/Grunt-Front-Stationary-128x128.png)
+![Grunt-Back](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/PNG/Grunt-Back-Stationary-128x128.png)
+![Grunt-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/PNG/Grunt-Left-Stationary-128x128.png)
+![Grunt-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/PNG/Grunt-Right-Stationary-128x128.png)
 <br>
-![Grunt-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Front-Walking-128x128.gif)
-![Grunt-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Back-Walking-128x128.gif)
-![Grunt-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Left-Walking-128x128.gif)
-![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Right-Walking-128x128.gif)
+![Grunt-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Front-Walking-128x128.gif)
+![Grunt-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Back-Walking-128x128.gif)
+![Grunt-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Left-Walking-128x128.gif)
+![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Right-Walking-128x128.gif)
 <br>
 ![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Death-128x128.gif)
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Attack-128x128.gif"/>
 <br>
 
 #### Objects
-![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
-![Diagonal-Sign-Right](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-DSign-Right-64x64.png)
-![Sign-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-FSign-64x64.png)
-![Gravestone](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Gravestone-64x64.png)
+![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
+![Diagonal-Sign-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Right-64x64.png)
+![Sign-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-FSign-64x64.png)
+![Gravestone](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-Gravestone-64x64.png)
 <br>
-![Gate-Arch](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-GateArch-256x256.png)
-![Gate-Posts](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-GatePosts-256x256.png)
-![Horizontal-Fence](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-HFence-256x256.png)
-![Vertical-Fence](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-VFence-256x256.png)
+![Gate-Arch](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-GateArch-256x256.png)
+![Gate-Posts](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-GatePosts-256x256.png)
+![Horizontal-Fence](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-HFence-256x256.png)
+![Vertical-Fence](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-VFence-256x256.png)
 <br>
-![Tree](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Tree-256x256.png)
-![Tree-Stump](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Stump-256x256.png)
-![Well](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-Well-256x256.png)
+![Tree](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-Tree-256x256.png)
+![Tree-Stump](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-Stump-256x256.png)
+![Well](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-Well-256x256.png)
 <br>
-![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
+![House-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-House-Front-512x512.png)  
 <br>
 #### Health
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/UI/PNG/UI-Heart-128x128.png"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/UI/GIF/UI-HeartLosing-128x128.gif"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/UI/PNG/UI-HeartGone-128x128.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-Heart-128x128.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/GIF/UI-HeartLosing-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HeartGone-128x128.png"/>
 <br>
 
 #### World Map
-(It is intended for there to be unseen space between cells so the map cells are not to be thought of as flush together in the game.)
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-LumberYard-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-ForestEdge-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-WheatField-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-LumberYard-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-ForestEdge-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-WheatField-1440x900.png" width="180"/>
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-RunDown-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-VillageSquare-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Lake-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-RunDown-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-VillageSquare-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-Lake-1440x900.png" width="180"/>
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-GrassyPlains-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-GrassyPlains-1440x900.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-Pathways-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Graveyard-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-Graveyard-1440x900.png" width="180"/>
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/empty.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-StartArea-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/empty.png" width="180"/>
 <br>
 
 #### Demo World Maps
