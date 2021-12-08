@@ -96,16 +96,13 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Lake-1440x900.png" width="180"/>
 <br>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-GrassyPlains-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Pathways-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-Pathways-1440x900.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-Graveyard-1440x900.png" width="180"/>
 <br>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-StartArea-1440x900.png" width="180"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/World/PNG/World-StartArea-1440x900.png" width="180"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/World-AboutArea-1440x900.png" width="180"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/World/PNG/empty.png" width="180"/>
 
 #### Demo World Maps
 This showcases what some of the areas of the map could look like with objects arranged on them.
