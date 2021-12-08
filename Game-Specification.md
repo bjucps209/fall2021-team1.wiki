@@ -108,7 +108,7 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <br>
 
 #### UI
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-StartBtn1-312x80.png"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-StartBtn1-312x80.png"/ width=78>
 <br>
 
 #### Objects
