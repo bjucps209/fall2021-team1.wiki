@@ -103,6 +103,9 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Death-128x128.gif)
 <br>
 
+#### NPC
+![NPC-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/NPC/PNG/NPC-Front-Stationary-128x128.png)
+
 #### Objects
 ![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
 ![Diagonal-Sign-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Right-64x64.png)
