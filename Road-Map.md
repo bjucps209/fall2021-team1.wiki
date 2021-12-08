@@ -39,4 +39,4 @@
 | Easter Eggs | Optional | Andrew Fox | Completed |
 | Sound Effects | Required | David Goff | Completed  |
 | High Score Screen | Required | David Goff | Completed |
-| Wizard Enemy | Optional | Joshua Douglas | In Progress | 
+| Wizard Enemy | Optional | Joshua Douglas | Completed | 
