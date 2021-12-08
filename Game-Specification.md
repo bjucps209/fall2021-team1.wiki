@@ -61,21 +61,26 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Grunt-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Left-Walking-128x128.gif)
 ![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Right-Walking-128x128.gif)
 <br>
-![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Grunt/GIF/Grunt-Death-128x128.gif)
+![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Grunt/GIF/Grunt-Death-128x128.gif)
 <br>
 
 #### Juggernaut
-![Grunt-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Front-Stationary-192x192.png)
-![Grunt-Back](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Back-Stationary-192x192.png)
-![Grunt-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Left-Stationary-192x192.png)
-![Grunt-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Right-Stationary-192x192.png)
+![Jugg-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Front-Stationary-192x192.png)
+![Jugg-Back](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Back-Stationary-192x192.png)
+![Jugg-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Left-Stationary-192x192.png)
+![Jugg-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/PNG/Jugg-Right-Stationary-192x192.png)
 <br>
-![Grunt-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Front-Walking-192x192-100ms.gif)
-![Grunt-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Back-Walking-192x192-100ms.gif)
-![Grunt-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Left-Walking-192x192-100ms.gif)
-![Grunt-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Right-Walking-192x192-100ms.gif)
+![Jugg-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Front-Walking-192x192-100ms.gif)
+![Jugg-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Back-Walking-192x192-100ms.gif)
+![Jugg-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Left-Walking-192x192-100ms.gif)
+![Jugg-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Right-Walking-192x192-100ms.gif)
 <br>
-![Grunt-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Jugg/GIF/Jugg-Death-192x192.gif)
+![Jugg-Front-Attack](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Front-Attack-192x192.gif)
+![Jugg-Back-Attack](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Back-Attack-192x192.gif)
+![Jugg-Left-Attack](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Left-Attack-192x192.gif)
+![Jugg-Right-Attack](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Right-Attack-192x192.gif)
+<br>
+![Jugg-Death](https://github.com/bjucps209/fall2021-team1/blob/main/Final%20Assets/Jugg/GIF/Jugg-Death-192x192.gif)
 <br>
 
 #### Objects
