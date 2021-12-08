@@ -83,6 +83,26 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Jugg-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Jugg/GIF/Jugg-Death-192x192.gif)
 <br>
 
+#### Wizard
+![Wizard-Front](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/PNG/Wizard-Front-Stationary-128x128.png)
+![Wizard-Back](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/PNG/Wizard-Back-Stationary-128x128.png)
+![Wizard-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/PNG/Wizard-Left-Stationary-128x128.png)
+![Wizard-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/PNG/Wizard-Right-Stationary-128x128.png)  
+<br>
+![Wizard-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Front-Walking-128x128.gif)
+![Wizard-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Back-Walking-128x128.gif)
+![Wizard-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Left-Walking-128x128.gif)
+![Wizard-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Right-Walking-128x128.gif)
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Front-Attack-128x192.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Back-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Left-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Right-Attack-128x128.gif"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Projectile-128x128.gif"/>
+![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Death-128x128.gif)
+<br>
+
 #### Objects
 ![Diagonal-Sign-Left](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Left-64x64.png)
 ![Diagonal-Sign-Right](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Objects/PNG/Objects-DSign-Right-64x64.png)
