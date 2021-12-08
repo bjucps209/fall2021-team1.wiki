@@ -109,6 +109,16 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 
 #### UI
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-StartBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-AboutBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HighscoresBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HelpBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-CreditsBtn1-312x80.png" width="156"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-StartBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-AboutBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HighscoresBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-HelpBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-CreditsBtn2-312x80.png" width="156"/>
 <br>
 
 #### Objects
