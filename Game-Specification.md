@@ -94,7 +94,7 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Wizard-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Left-Walking-128x128.gif)
 ![Wizard-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Right-Walking-128x128.gif)
 <br>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Front-Attack-128x192.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Front-Attack-128x128.gif"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Back-Attack-128x128.gif"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Left-Attack-128x128.gif"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Wizard/GIF/Wizard-Right-Attack-128x128.gif"/>
