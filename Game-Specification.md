@@ -136,13 +136,19 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-SaveBtn1-312x80.png" width="156"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-LoadBtn1-312x80.png" width="156"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-QuitBtn1-312x80.png" width="156"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-PauseBtn1-312x80.png" width="40"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-PauseBtn1-80x80.png" width="40"/>
 <br>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-ResumeBtn2-312x80.png" width="156"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-SaveBtn2-312x80.png" width="156"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-LoadBtn2-312x80.png" width="156"/>
 <img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-QuitBtn2-312x80.png" width="156"/>
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-PauseBtn2-312x80.png" width="40"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-PauseBtn2-80x80.png" width="40"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-YesBtn1-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-NoBtn1-312x80.png" width="156"/>
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-YesBtn2-312x80.png" width="156"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/UI/PNG/UI-NoBtn2-312x80.png" width="156"/>
 <br>
 
 
