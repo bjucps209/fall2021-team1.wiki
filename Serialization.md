@@ -35,8 +35,8 @@ Static method that takes in a line of data and returns an entity with the saved 
 ```
 WORLD::{DIFFICULTY_LEVEL}::{MAP_LOCATION}::{SCORE}
 PLAYER::{X}::{Y}:{HEALTH}::{DAMAGE}::{SPEED}
-NPC::{X}::{Y}::{MESSAGE}
-ITEM::{X}::{Y}::{MESSAGE}::{SCORE_INCREASE}
+NPC::{X}::{Y}::{MESSAGE}::{DESCRIPTION}
+ITEM::{X}::{Y}::{MESSAGE}::{DESCRIPTION}::{SCORE_INCREASE}
 {ENEMY_TYPE}::{UNUSED_ID}::{X}::{Y}::{STATE}
 ```
 
