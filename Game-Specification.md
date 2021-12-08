@@ -40,10 +40,14 @@ Juggernaut type enemies will slowly approach the player attacking once they are 
 ![Player-Front-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Front-Walking-128x128.gif)
 ![Player-Back-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Back-Walking-128x128.gif)
 ![Player-Left-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Left-Walking-128x128.gif)
-![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)  
+![Player-Right-Walking](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Right-Walking-128x128.gif)
+<br>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Front-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Back-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Left-Attack-128x128.gif"/>
+<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Right-Attack-128x128.gif"/>
 <br>
 ![Player-Death](https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Death-128x128.gif)
-<img src="https://github.com/bjucps209/fall2021-team1/blob/main/src/Final%20Assets/Player/GIF/Player-Attack-128x128.gif"/>
 <br>
 
 #### Grunt
