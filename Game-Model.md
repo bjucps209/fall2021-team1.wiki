@@ -112,6 +112,7 @@ Methods:
 
 ### Item
 Class for items such as collectibles, buildings, and foliage. Inherits from NPC.
+
 Variables:
 * scoreIncrease - The score bonus upon interacting with the item.
 
