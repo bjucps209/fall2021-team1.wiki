@@ -26,7 +26,7 @@ All enemies in the world will default to a patrolling state. In this state they 
 
 Grunt type enemies will simply charge towards the player, attacking once they get close. When the player attacks and hits a Grunt, the enemy becomes halted in its place for a brief moment.
 
-Wizard type enemies will attempt to keep a certain distance from the player when they are not firing a projectile. Once a Wizard shoots a projectile at the player, they will enter a recharge state where they will stand still for one second before entering their attack state again.
+Wizard type enemies will attempt to keep a certain distance from the player while firing projectiles.
 
 Juggernaut type enemies will slowly approach the player attacking once they are close enough. Once the Juggernaut has landed an attack, it will enter a frenzy state where it's speed is dramatically increased to rush the player. After the Juggernaut reaches the player it enters its regular attack state again. The frenzy state will only trigger if the Juggernaut is in its attack state and its frenzy cooldown has reached 0.
 
