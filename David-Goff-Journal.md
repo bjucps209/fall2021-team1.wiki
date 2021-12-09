@@ -27,6 +27,7 @@ David's Game Project Time Journal:
 	* Added sounds (12/7) - 15 minutes
 	* Work Day (12/7) - 45 minutes
 	* Bug Fixing (12/7) - 3 hours
+	* Documentation (12/8) - 1.5 hours
 
 
-Total: 48 hrs. 30 min.
+Total: 50 hours!
