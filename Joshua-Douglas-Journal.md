@@ -10,6 +10,7 @@
 | 12/1/2021 | 1:30 | Collision and player attack changes/implementation. |
 | 12/3/2021 | 6:30 | Collision, bugfixes, etc. (Collision is still broken). |
 | 12/4/2021 | 7:00 | Collision fixed, knockback and cheat mode added, more bugfixing. |
-| 12/8/2021 | 7:00 | Added wizard enemy, WIP. Fixed a few things. |
+| 12/7/2021 | 7:00 | Added wizard enemy, WIP. Fixed a few things. |
+| 12/8/2021 | 6:00 | Fixed wizard, and other things. Added comments all over the place. Removed unused id system. |
 
-Total Time Spent: 33:15
+Total Time Spent: 39:15
