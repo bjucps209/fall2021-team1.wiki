@@ -1,23 +1,14 @@
 # High Score Design
 
-
-## process()
-This method will take the last score recorded by the last player and will compare it to the array list of high scores to see if it even places in the list. If it does place, it then needs to find the appropriate place to put the new high score and then call save().
+## Leaderboard.java
+### Leaderboard()
+This constructor takes an array list of HighScore objects and puts that array list into a global variable called "highscores."
 <br>
 
-## load()
-This method will load the list of high scores from a text file, create HighScore objects out of the data, and store the objects into an arraylist<HighScore>.
+### process()
+This method takes the player's name and score and compares it to the scores in the array list of highscores. If it finds a condition where the player's score is greater than or equal to the current score it is comparing it to, the method will then drop the last high score off of the list and add the player's new high score to the current position in the array list.
 <br>
-
-## save()
-This method will take the current array list of high scores and save them into a text file.
-<br>
-
-## File Data Order
-`{Playername}:{Score}, {Playername}:{Score}, ...`
  
-## Design Review
-Date: 11/09/21  
-Time: 11:27 pm  
-Reviewer: Joshua Douglas  
+### Design Review
+
 
