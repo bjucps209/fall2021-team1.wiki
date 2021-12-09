@@ -95,6 +95,7 @@ Variables:
 
 ### Projectile
 Projectile shot by Wizard, inherits from Enemy.
+
 * No unique variables.
 * No unique methods.
 
