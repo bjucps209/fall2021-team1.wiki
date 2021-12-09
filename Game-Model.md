@@ -139,7 +139,7 @@ Holds a list of all the zones in the game.
 Variables:
 * listStarterArea, listPathways, listGraveyard, listGrassyplains, listVillageSquare, listMarket, listLumberYard, listLake, listForestEdge, listWheatField - The objectlist for each zone in the game.
 
-* start, pathway, villageSquare, grassyPlains, graveyard, market, lake, wheatFields, forestEdge, lumberYard - every available zone in the game.
+* start, pathway, villageSquare, grassyPlains, graveyard, market, lake, wheatFields, forestEdge, lumberYard - Every available zone in the game.
 
 * levels - The ArrayList that holds every zone in the game.
 
@@ -147,6 +147,11 @@ Methods:
 * setDirectionalZones(Zone currentZone, Zone northZone, Zone westZone, Zone southZone, Zone eastZone) - Sets a zone's north, west, south, and east possible zones.
 
 * generateLists() - Creates a list of objects for each zone.
+
+
+
+
+
 
 
 ## Design Review
