@@ -1,4 +1,4 @@
-![Game Model](https://github.com/bjucps209/fall2021-team1/blob/main/UML%20Diagram%20Game%20Model.png)
+
 
 ### World
 The central class of the model. It holds a list of all the entities in the current world location.
