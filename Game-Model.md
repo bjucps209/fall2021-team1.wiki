@@ -107,8 +107,6 @@ Variables:
 * message - The message the NPC says when interacted with.
 * description - The description of the NPC.
 
-Methods:
-
 
 ### Item
 Class for items such as collectibles, buildings, and foliage. Inherits from NPC.
